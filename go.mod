@@ -1,6 +1,6 @@
 module github.com/mallocator/domain-checker
 
-go 1.26.0
+go 1.26.11
 
 require (
 	github.com/likexian/whois v1.15.7

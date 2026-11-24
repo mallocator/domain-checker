@@ -15,7 +15,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-s -w" -trimpath -o /checker && 
     upx --best --lzma /checker
 
 # Final stage
-FROM alpine:3.18
+FROM alpine:3.24
 RUN apk add --no-cache ca-certificates
 COPY --from=build /checker /checker
 ENTRYPOINT ["/checker"]
